@@ -56,7 +56,6 @@ I build backend, web and IoT projects — from data structures and backend logic
 |---|---|---|
 | [Smart Visitor Entry System](https://github.com/sumeyye-yetim/smart-visitor-entry-system) | IoT access control: RFID authentication, real-time logging, email alerts and an admin panel | Arduino (C++), Python, PHP, MySQL |
 | Listify *(in progress)* | Desktop task and list management app | Java |
-| [Turkish App Reviews](https://github.com/sumeyye-yetim/aien4101-turkish-app-reviews) | Predicting star ratings of Turkish Google Play reviews | Machine Learning, NLP |
 | [City Connection Project](https://github.com/sumeyye-yetim/CityConnectionProject) | Graph-based city routing: BFS, DFS, shortest path, cycle detection | Java, Graphs, Hash Tables |
 | [File System Simulator](https://github.com/sumeyye-yetim/FileSystemSimulator) | Tree-structured file system with USER/SYSTEM access control | Java, Trees, OOP |
 | [Student Linked List Simulations](https://github.com/sumeyye-yetim/StudentLinkedListSimulations) | Elimination game and message passing with circular and doubly linked lists | Java, Linked Lists |
