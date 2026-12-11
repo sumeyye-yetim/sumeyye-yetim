@@ -11,6 +11,24 @@ I build backend, web and IoT projects — from data structures and backend logic
 
 ---
 
+## ✨ Spotlight: Listify
+
+<a href="https://github.com/sumeyye-yetim/Listify">
+  <img src="https://raw.githubusercontent.com/sumeyye-yetim/Listify/main/docs/screenshots/tasks.png" alt="Listify" width="720">
+</a>
+
+A desktop task manager with a built-in Pomodoro timer and a weekly workload view.
+**Java 17 · JavaFX · SQLite · JUnit 5 · GitHub Actions**
+
+- Tasks with priorities, due dates and time estimates; filtering, sorting and CSV export
+- Pomodoro timer with focus/break modes and a progress ring; focus time is tracked per week
+- Secure local accounts (PBKDF2 password hashing), owner-only data files and per-user access checks
+- Automated tests and CI; installers for macOS and Windows are built automatically on every release
+
+[**View the repository**](https://github.com/sumeyye-yetim/Listify) · [**Download the latest release**](https://github.com/sumeyye-yetim/Listify/releases/latest)
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -22,17 +40,21 @@ I build backend, web and IoT projects — from data structures and backend logic
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**Web & Backend**
+**Frameworks, Web & Data**
 
+![JavaFX](https://img.shields.io/badge/JavaFX-4F46E5?style=flat&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-555555?style=flat)
 
 **Tools & Hardware**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat&logo=xampp&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
@@ -50,12 +72,12 @@ I build backend, web and IoT projects — from data structures and backend logic
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 | Project | Description | Tech |
 |---|---|---|
+| [**Listify**](https://github.com/sumeyye-yetim/Listify) | Desktop task manager with a Pomodoro timer, weekly workload view, tests and CI/CD | Java, JavaFX, SQLite, GitHub Actions |
 | [Smart Visitor Entry System](https://github.com/sumeyye-yetim/smart-visitor-entry-system) | IoT access control: RFID authentication, real-time logging, email alerts and an admin panel | Arduino (C++), Python, PHP, MySQL |
-| Listify *(in progress)* | Desktop task and list management app | Java |
 | [City Connection Project](https://github.com/sumeyye-yetim/CityConnectionProject) | Graph-based city routing: BFS, DFS, shortest path, cycle detection | Java, Graphs, Hash Tables |
 | [File System Simulator](https://github.com/sumeyye-yetim/FileSystemSimulator) | Tree-structured file system with USER/SYSTEM access control | Java, Trees, OOP |
 | [Student Linked List Simulations](https://github.com/sumeyye-yetim/StudentLinkedListSimulations) | Elimination game and message passing with circular and doubly linked lists | Java, Linked Lists |
